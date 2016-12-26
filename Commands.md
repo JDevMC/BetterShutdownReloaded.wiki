@@ -1,0 +1,3 @@
+# Commands
+
+### /bs addserver <serverName>
