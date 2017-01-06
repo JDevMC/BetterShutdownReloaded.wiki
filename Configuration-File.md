@@ -59,4 +59,11 @@ This will cause the plugin to send a message to the player that says 'The sever 
 # In some servers, the default option (5) may not be enough due to a large amount of players connected
 # If you are experiencing problems with certain players that are not moved to a lobby before stopping
 # Increase this number to a higher value, but remember not to put ridiculously high numbers.
-WaitTime: 5
+WaitTime: 7
+```
+This setting is very important. It defines the amount of time the plugin can use to kick all players before shutting down. Setting it to 7, for example, will cause the following behaviour. When you stop the server, the plugin will stop that process. Start kicking everyone out of it. Then, when 7 seconds have passed, it will return to the shutdown process and shut the server down. 
+
+If you're having problems with some players not being kicked out, increase this number. But be careful, don't but put really high numbers, or else it can cause problems. Also, don't put number lower than 5, as it may cause problems.
+
+### Help with the configuration file
+If you need help with the configuration file, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread here.
