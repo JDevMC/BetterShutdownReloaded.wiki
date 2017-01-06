@@ -66,4 +66,4 @@ This setting is very important. It defines the amount of time the plugin can use
 If you're having problems with some players not being kicked out, increase this number. But be careful, don't but put really high numbers, or else it can cause problems. Also, don't put number lower than 5, as it may cause problems.
 
 ### Help with the configuration file
-If you need help with the configuration file, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread here.
+If you need help with the configuration file, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread [here](https://www.spigotmc.org/threads/bettershutdown-reloaded.206931/).
