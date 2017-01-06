@@ -1,4 +1,3 @@
-# Commands
 Here there is a list with all the commands, aliases and usages of the commands. It also contains some examples and an explanation of what each command does.
 
 Command | Aliases | Example | What it does
@@ -14,5 +13,5 @@ Command | Aliases | Example | What it does
 /bs reload | None | /bs reload | Reloads the config file to apply changes.
 
 
-### Command Help
+### Help with commands
 If you need help with anything, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread here. 
