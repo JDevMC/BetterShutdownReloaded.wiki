@@ -10,3 +10,6 @@ Command | Permission
 /bs setleave | bettershutdown.setleave
 /bs setstop | bettershutdown.setstop
 /bs reload | bettershutdown.reload
+
+### Help with permissions
+If you need help with anything, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread here. 
