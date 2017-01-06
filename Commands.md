@@ -12,3 +12,7 @@ Command | Aliases | Example | What it does
 /bs setleave <message> | None | /bs setleave &cYou've been kicked to a lobby. | Sets the leave message. Supports color codes.
 /bs setstop <message> | None | /bs setstop &cThe server is shutting down. Try again in a bit. | Sets the stop message, sent to players when trying to join while the server is shutting down. Supports color codes.
 /bs reload | None | /bs reload | Reloads the config file to apply changes.
+
+
+### Command Help
+If you need help with anything, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread here. 
