@@ -14,4 +14,4 @@ Command | Aliases | Example | What it does
 
 
 ### Help with commands
-If you need help with anything, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread [here](https://www.spigotmc.org/threads/bettershutdown-reloaded.206931/). 
+If you need help with anything, open an issue on GitHub [here](https://github.com/JDevMC/BetterShutdownReloaded/issues), PM me on Spigot [here](https://www.spigotmc.org/members/joserex65.15664/) or leave a message on the discussion thread [here](https://www.spigotmc.org/threads/bettershutdown-reloaded.206931/).
