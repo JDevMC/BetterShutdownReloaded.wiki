@@ -1,5 +1,6 @@
 # Commands
 Here there is a list with all the commands, aliases and usages of the commands. It also contains some examples and an explanation of what each command does.
+
 Command | Aliases | Example | What it does
 ------------ | ------------- | ------------- | -------------
 /bs help [command] | None | /bs help OR /bs help addserver | Display general help or specific help if a command is provided.
