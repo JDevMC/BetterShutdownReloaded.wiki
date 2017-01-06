@@ -1,4 +1,5 @@
 Here there is a list with all the permissions for the plugin and their associated commands.
+
 Command | Permission
 ------------ | -------------
 /bs help | bettershutdown.help
