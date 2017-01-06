@@ -1,7 +1,7 @@
 # Commands
 
 Command | Aliases | Example | What it does
------------- | -------------
+------------ | ------------- | ------------- | -------------
 /bs help [command] | None | /bs help || /bs help addserver | Display general help or specific help if a command is provided.
 /bs addserver <server>  | /bs addsv <server> | /bs addserver lobby01 | Adds a server to the server list. It must be a server on your BungeeCord config..
 /bs removeserver<server>  | /bs removesv<server> | /bs removeserver lobby01 | Removes a server form the server list. It must be a server that is on the server list already.
